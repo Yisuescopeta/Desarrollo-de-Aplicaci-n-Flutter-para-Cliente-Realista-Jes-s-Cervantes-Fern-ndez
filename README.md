@@ -1,6 +1,8 @@
-# MarketMove S.L - Flutter
+# MarketMove S.L - Plataforma de Gestión Empresarial
 
-Sistema de gestión empresarial completo desarrollado en Flutter con Supabase como backend.
+MarketMove S.L es una solución de gestión empresarial diseñada para pequeñas y medianas empresas que necesitan controlar ventas, gastos, inventario y resultados en tiempo real desde cualquier dispositivo.
+
+El sistema está desarrollado con Flutter y utiliza Supabase (PostgreSQL en la nube) como backend, lo que ofrece una base tecnológica moderna, escalable y segura, preparada para acompañar el crecimiento del negocio del cliente.
 
 ![MarketMove S.L](assets/images/logo.png)
 
