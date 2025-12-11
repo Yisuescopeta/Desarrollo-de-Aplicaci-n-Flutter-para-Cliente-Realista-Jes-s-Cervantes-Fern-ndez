@@ -100,6 +100,11 @@ class _PantallaProductosState extends State<PantallaProductos> with SingleTicker
     final productos = _filtrarProductos(productosService.productos);
 
     return Scaffold(
+      floatingActionButton: FloatingActionButton.extended(
+        onPressed: () => context.push('/productos/nuevo'),
+        icon: const Icon(Icons.add_rounded),
+        label: const Text('Nuevo Producto'),
+      ),
       body: CustomScrollView(
         controller: _scrollController,
         slivers: [

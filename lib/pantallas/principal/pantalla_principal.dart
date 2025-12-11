@@ -177,20 +177,24 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
   }
 
   Widget? _buildFAB() {
-    // Mostrar FAB solo en las pantallas de lista (no en las de detalle/nuevo)
+    // Ruta actual en GoRouter
     final ubicacion = GoRouterState.of(context).matchedLocation;
-    
-    // No mostrar FAB si estamos en una subruta (nuevo, detalle, categorias, etc.)
-    if (ubicacion.contains('/nueva') || 
-        ubicacion.contains('/nuevo') || 
+    // Ruta asociada al item de navegación activo
+    final rutaActual = _items[_indiceActual].ruta;
+
+    // Subrutas donde nunca debe aparecer el FAB
+    final esPantallaNuevoODetalle =
+        ubicacion.contains('/nueva') ||
+        ubicacion.contains('/nuevo') ||
         ubicacion.contains('/detalle') ||
-        ubicacion.contains('/categorias') ||
-        RegExp(r'/[a-f0-9-]{36}').hasMatch(ubicacion)) {
+        RegExp(r'/[a-f0-9-]{36}').hasMatch(ubicacion);
+
+    if (esPantallaNuevoODetalle) {
       return null;
     }
-    
-    // Solo mostrar FAB en la ruta exacta de las listas
-    if (ubicacion == '/ventas') {
+
+    // FAB para ventas cuando la pestaña activa es Ventas y estamos en la lista
+    if (rutaActual == '/ventas' && ubicacion.startsWith('/ventas')) {
       return FloatingActionButton.extended(
         onPressed: () => context.push('/ventas/nueva'),
         icon: const Icon(Icons.add_rounded),
@@ -198,19 +202,12 @@ class _PantallaPrincipalState extends State<PantallaPrincipal> {
       );
     }
     
-    if (ubicacion == '/gastos') {
+    // FAB para gastos cuando la pestaña activa es Gastos y estamos en la lista
+    if (rutaActual == '/gastos' && ubicacion.startsWith('/gastos')) {
       return FloatingActionButton.extended(
         onPressed: () => context.push('/gastos/nuevo'),
         icon: const Icon(Icons.add_rounded),
         label: const Text('Nuevo Gasto'),
-      );
-    }
-    
-    if (ubicacion == '/productos') {
-      return FloatingActionButton.extended(
-        onPressed: () => context.push('/productos/nuevo'),
-        icon: const Icon(Icons.add_rounded),
-        label: const Text('Nuevo Producto'),
       );
     }
     
