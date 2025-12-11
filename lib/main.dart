@@ -94,7 +94,7 @@ class CRMApp extends StatelessWidget {
         builder: (context, proveedorTema, proveedorIdioma, child) {
           return MaterialApp.router(
             // Configuración básica
-            title: 'CRM Pro',
+            title: 'MarketMove S.L',
             debugShowCheckedModeBanner: false,
             
             // Tema de la aplicación

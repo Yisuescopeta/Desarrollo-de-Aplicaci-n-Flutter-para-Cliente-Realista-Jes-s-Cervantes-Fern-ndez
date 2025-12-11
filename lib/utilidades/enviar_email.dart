@@ -71,7 +71,7 @@ class EnviarEmail {
       
       // Generar cuerpo del email
       final cuerpo = '''
-Reporte CRM Pro - ${formatoFecha.format(ahora)}
+Reporte MarketMove S.L - ${formatoFecha.format(ahora)}
 
 RESUMEN MENSUAL
 ===============
@@ -94,12 +94,12 @@ Gastos hoy: €${gastosService.gastosTotalHoy.toStringAsFixed(2)}
 
 ---
 
-Este reporte fue generado automáticamente por CRM Pro.
+Este reporte fue generado automáticamente por MarketMove S.L.
       ''';
 
       final email = Email(
         body: cuerpo,
-        subject: 'Reporte CRM Pro - ${formatoFecha.format(ahora)}',
+        subject: 'Reporte MarketMove S.L - ${formatoFecha.format(ahora)}',
         recipients: [destinatario],
         isHTML: false,
       );
@@ -144,7 +144,7 @@ Stock actual: $stockActual unidades
 Por favor, considere reponer el inventario lo antes posible.
 
 ---
-CRM Pro - Sistema de gestión
+MarketMove S.L - Sistema de gestión
         ''',
         subject: 'Alerta de Stock Bajo - $nombreProducto',
         recipients: [destinatario],
@@ -172,7 +172,7 @@ CRM Pro - Sistema de gestión
 
       final email = Email(
         body: '''
-RESUMEN SEMANAL CRM Pro
+RESUMEN SEMANAL MarketMove S.L
 ${formatoFecha.format(inicioSemana)} - ${formatoFecha.format(ahora)}
 
 ===============================================
@@ -189,9 +189,9 @@ Ganancia neta: €${ganancia.toStringAsFixed(2)}
 
 ===============================================
 
-¡Gracias por usar CRM Pro!
+¡Gracias por usar MarketMove S.L!
         ''',
-        subject: 'Resumen Semanal - CRM Pro',
+        subject: 'Resumen Semanal - MarketMove S.L',
         recipients: [destinatario],
         isHTML: false,
       );

@@ -5,7 +5,7 @@
     <key>CFBundleDevelopmentRegion</key>
     <string>es</string>
     <key>CFBundleDisplayName</key>
-    <string>CRM Pro</string>
+    <string>MarketMove S.L</string>
     <key>CFBundleExecutable</key>
     <string>$(EXECUTABLE_NAME)</string>
     <key>CFBundleIdentifier</key>
@@ -13,7 +13,7 @@
     <key>CFBundleInfoDictionaryVersion</key>
     <string>6.0</string>
     <key>CFBundleName</key>
-    <string>CRM Pro</string>
+    <string>MarketMove S.L</string>
     <key>CFBundlePackageType</key>
     <string>APPL</string>
     <key>CFBundleShortVersionString</key>
@@ -49,9 +49,9 @@
     <true/>
     <!-- Permisos de cámara para fotos de gastos -->
     <key>NSCameraUsageDescription</key>
-    <string>CRM Pro necesita acceso a la cámara para adjuntar fotos a los gastos</string>
+    <string>MarketMove S.L necesita acceso a la cámara para adjuntar fotos a los gastos</string>
     <key>NSPhotoLibraryUsageDescription</key>
-    <string>CRM Pro necesita acceso a la galería para seleccionar fotos</string>
+    <string>MarketMove S.L necesita acceso a la galería para seleccionar fotos</string>
     <!-- Deep linking para OAuth -->
     <key>CFBundleURLTypes</key>
     <array>

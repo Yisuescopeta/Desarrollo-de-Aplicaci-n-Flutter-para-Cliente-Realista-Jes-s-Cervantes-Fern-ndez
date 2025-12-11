@@ -46,7 +46,7 @@ class DrawerLateral extends StatelessWidget {
                     ),
                     const SizedBox(width: 12),
                     const Text(
-                      'CRM Pro',
+                      'MarketMove S.L',
                       style: TextStyle(color: Colors.white, fontSize: 24, fontWeight: FontWeight.bold),
                     ),
                   ],

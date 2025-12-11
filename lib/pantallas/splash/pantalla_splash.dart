@@ -105,7 +105,7 @@ class _PantallaSplashState extends State<PantallaSplash> with SingleTickerProvid
                 FadeInUp(
                   delay: const Duration(milliseconds: 400),
                   child: const Text(
-                    'CRM Pro',
+                    'MarketMove S.L',
                     style: TextStyle(
                       fontSize: 42,
                       fontWeight: FontWeight.bold,

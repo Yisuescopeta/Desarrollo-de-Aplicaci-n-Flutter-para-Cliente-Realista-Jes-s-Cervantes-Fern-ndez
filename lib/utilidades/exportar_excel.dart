@@ -26,7 +26,7 @@ class ExportarExcel {
       // Hoja de Resumen
       final resumen = excel['Resumen'];
       resumen.appendRow([
-        TextCellValue('REPORTE CRM PRO'),
+        TextCellValue('REPORTE MarketMove S.L'),
       ]);
       resumen.appendRow([
         TextCellValue('Período: ${formatoFecha.format(fechaInicio)} - ${formatoFecha.format(fechaFin)}'),
@@ -111,7 +111,7 @@ class ExportarExcel {
       // Compartir archivo
       await Share.shareXFiles(
         [XFile(file.path)],
-        subject: 'Reporte CRM Pro',
+        subject: 'Reporte MarketMove S.L',
         text: 'Reporte del ${formatoFecha.format(fechaInicio)} al ${formatoFecha.format(fechaFin)}',
       );
 
@@ -159,7 +159,7 @@ class ExportarExcel {
       final file = File('${dir.path}/$fileName');
       await file.writeAsBytes(bytes);
 
-      await Share.shareXFiles([XFile(file.path)], subject: 'Ventas CRM Pro');
+      await Share.shareXFiles([XFile(file.path)], subject: 'Ventas MarketMove S.L');
 
       return file.path;
     } catch (e) {
@@ -203,7 +203,7 @@ class ExportarExcel {
       final file = File('${dir.path}/$fileName');
       await file.writeAsBytes(bytes);
 
-      await Share.shareXFiles([XFile(file.path)], subject: 'Gastos CRM Pro');
+      await Share.shareXFiles([XFile(file.path)], subject: 'Gastos MarketMove S.L');
 
       return file.path;
     } catch (e) {

@@ -8,7 +8,7 @@ class Traducciones {
     // ============================================
     // GENERAL
     // ============================================
-    'app_name': {'es': 'CRM Pro', 'en': 'CRM Pro'},
+    'app_name': {'es': 'MarketMove S.L', 'en': 'MarketMove S.L'},
     'loading': {'es': 'Cargando...', 'en': 'Loading...'},
     'error': {'es': 'Error', 'en': 'Error'},
     'success': {'es': 'Éxito', 'en': 'Success'},

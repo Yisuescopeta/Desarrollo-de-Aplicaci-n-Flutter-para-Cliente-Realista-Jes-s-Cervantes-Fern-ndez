@@ -1,8 +1,8 @@
-# CRM Pro - Flutter
+# MarketMove S.L - Flutter
 
 Sistema de gestión empresarial completo desarrollado en Flutter con Supabase como backend.
 
-![CRM Pro](assets/images/logo.png)
+![MarketMove S.L](assets/images/logo.png)
 
 ## 🚀 Características
 
@@ -199,4 +199,4 @@ Este proyecto es privado y su uso está restringido al cliente autorizado.
 
 ---
 
-**CRM Pro** - Gestión empresarial inteligente
+**MarketMove S.L** - Gestión empresarial inteligente
